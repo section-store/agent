@@ -1,0 +1,34 @@
+{
+  "name": "section-store",
+  "version": "1.0.0",
+  "description": "Check a public storefront against Section Store's bundle study and cart drawer report, rebuild carts and bundles from screenshots and run two-step A/B tests.",
+  "author": {
+    "name": "Section Store",
+    "email": "daniel@section.store"
+  },
+  "homepage": "https://section.store/pages/mcp",
+  "repository": "https://github.com/section-store/agent",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "skills": [
+    "./skills/storefront-audit",
+    "./skills/offer-cloner"
+  ],
+  "mcpServers": {
+    "section-store": {
+      "type": "http",
+      "url": "https://mcp.section.store/mcp"
+    }
+  },
+  "keywords": [
+    "section-store",
+    "mcp",
+    "cro",
+    "aov",
+    "bundles",
+    "quantity-breaks",
+    "cart-drawer",
+    "ab-testing",
+    "ecommerce"
+  ]
+}

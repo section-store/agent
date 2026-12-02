@@ -1,0 +1,23 @@
+{
+  "name": "section-store-agent",
+  "owner": {
+    "name": "Section Store",
+    "email": "daniel@section.store"
+  },
+  "metadata": {
+    "description": "Storefront audit, offer cloning, bundles, cart drawer and A/B testing skills with Section Store's hosted MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "section-store",
+      "description": "Check a public storefront against Section Store's bundle study and cart drawer report, rebuild carts and bundles from screenshots and run two-step A/B tests.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/storefront-audit",
+        "./skills/offer-cloner"
+      ]
+    }
+  ]
+}
