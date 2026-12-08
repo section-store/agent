@@ -15,7 +15,7 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/bundle-builder",
+        "./skills/shopify-bundles-builder",
         "./skills/storefront-audit",
         "./skills/offer-cloner"
       ]

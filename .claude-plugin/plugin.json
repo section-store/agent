@@ -11,7 +11,7 @@
   "repository": "https://github.com/section-store/agent",
   "license": "MIT",
   "skills": [
-    "./skills/bundle-builder",
+    "./skills/shopify-bundles-builder",
     "./skills/storefront-audit",
     "./skills/offer-cloner"
   ],
