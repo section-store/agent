@@ -7,7 +7,7 @@ description: Create, design, price, replicate (from a screenshot or store URL), 
 
 Help merchants design, replicate, and launch high-converting product-page bundles in Section Store. Maximize contribution profit and AOV without breaking checkout or publishing anything without the merchant's yes.
 
-Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four discovery tools (`list_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://mcp.section.store/go/skill-shopify-bundles-upsells?topic=bundles&medium=skill`).
+Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Five discovery tools (`list_bundle_templates`, `show_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://mcp.section.store/go/skill-shopify-bundles-upsells?topic=bundles&medium=skill`).
 
 ## 1. Start where the merchant is
 
@@ -18,6 +18,7 @@ Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four di
   1. **42 saved top-store templates:** Call `list_bundle_templates` (automatically ranked best fit first on a connected store; filterable by `mechanic`, `category`, `feature`, `query`). Full index: `references/bundle-templates.md`.
   2. **Live market benchmarks:** Call `get_bundle_benchmarks` (1,275 bundle offers found across 4,861 visited stores, 16 to 23 Oct 2026; exact discount medians from 397 stores). Always quote sample sizes and capture dates.
   3. **Live competitor scouting:** If they name aspirational brands or want fresh ideas beyond the 42 templates, call `check_storefront` on those URLs (or inspect live pages if your environment can browse).
+- **Show ideas visually in chat.** Whenever pitching 2 or 3 bundle ideas, **always call `show_bundle_templates`** with each idea's template `key`, matched `product_id`, short `title`, one-line `summary`, and your proposed safe `changes` (discounts or companion products). That renders live, clickable widgets right in chat with a Store look / Template look switch and a Build this one button (and sample previews for guests) without saving unused draft bundles. In clients without interactive cards, share each `preview_url`.
 
 ## 2. AOV and margin guardrails
 

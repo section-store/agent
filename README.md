@@ -54,11 +54,12 @@ gemini extensions install https://github.com/section-store/agent
 
 ## MCP tools
 
-### Public tools (4 tools, no sign-in needed)
+### Public tools (5 tools, no sign-in needed)
 
 | Tool | What it returns |
 |---|---|
 | `list_bundle_templates` | Lists 42 saved bundle templates modeled on top stores across 5 mechanics and 10 categories (ranked best fit first once a store is connected). |
+| `show_bundle_templates` | Renders 1 to 4 chosen templates as live, clickable bundle widgets right in chat (on the store's real products with a Store look / Template look switch and Build this one button, or on sample products before sign-in). |
 | `check_storefront` | Reads a public storefront's page source (best seller or one product URL) and reports visible bundle offers, cart drawer, free shipping bar and upsells. |
 | `get_bundle_benchmarks` | Numbers from 1,275 bundle offers found across 4,861 high-traffic stores we visited (16 to 23 October 2026). Includes offer types, tier ladders, exact discounts from 397 stores and six niche cuts. |
 | `get_cart_benchmarks` | Numbers from 3,666 live cart drawers built with Section Store (25 November 2026). Includes block adoption, reward bar ladders, free shipping medians for six markets and editor starting defaults. |
