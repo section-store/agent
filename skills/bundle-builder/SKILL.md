@@ -7,7 +7,7 @@ description: Use when a merchant wants to design, price, inspire, create, replic
 
 Help merchants design, replicate, and launch high-converting product-page bundles in Section Store. Maximize contribution profit and AOV without breaking checkout or publishing anything without the merchant's yes.
 
-Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four discovery tools (`list_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://apps.shopify.com/section-factory`).
+Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four discovery tools (`list_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://mcp.section.store/go/skill-bundle-builder?topic=bundles&medium=skill`).
 
 ## 1. Start where the merchant is
 
@@ -36,7 +36,7 @@ Read `references/engine-reference.md` when configuring swatches, mix-and-match s
 - **One bundle per product page.** If an active bundle already targets that product, propose an A/B test (`create_ab_test`, edit `version: "B"`) instead of colliding with or overwriting a live offer.
 - **Free shipping inside a bundle is text-only.** A `"Free shipping"` text gift or benefit line adds no shipping discount at checkout. Only write it when the tier total genuinely clears the store's shipping threshold or live cart drawer reward bar, and note how checkout grants it.
 - **Tiers unlock by quantity, never by spend.** Spend thresholds belong in the Cart Drawer reward bar, not a product-page bundle. Bundles also do not target by customer tag or market.
-- **Start from a saved template when one fits.** Pass `library_template` (a key from `list_bundle_templates`) and `look` (`"store"` to adapt colors and corners at 4.5:1 contrast, or `"original"` to keep the template's own look) to `create_bundle`, then layer custom `changes` on top.
+- **Start from a saved template when one fits, but never copy its raw discounts blindly.** Pass `library_template` (a key from `list_bundle_templates`) and `look` (`"store"` to adapt colors and corners at 4.5:1 contrast, or `"original"` to keep the template's own look) to `create_bundle`. Because the 42 templates come from real stores, some carry steep source-store discounts (50%+ off) or reversed tier order. Use `library_template` for its proven visual layout, and set or confirm the merchant's own quantities, tier order, and discounts via `changes.options` to match their margins.
 - **Ask the one color question when copying.** Before building from a saved template, screenshot, or store link, ask whether to match the merchant's store colors or keep the reference's colors.
 - **Confirm discount stacking changes.** `combine_with_other_discounts` defaults to stacking with order, product, and shipping discounts. Confirm before restricting it because unticking categories can block cart rewards or promo codes.
 - **Settings before CSS.** Use native schema settings and `variant_picker` custom swatches first so the merchant can keep editing visually in the app. Use `custom_css` only for visual details no setting covers.

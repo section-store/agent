@@ -47,4 +47,4 @@ Keep the answer short and concrete:
 ## Step 3: Offer to build, preview and A/B test
 
 - **If a store is connected to Section Store MCP:** Offer to build a draft bundle (`create_bundle`) or cart drawer (`create_cart`), render a preview (`render_bundle_preview` / `render_cart_preview`), or stage an A/B test (`create_ab_test`). Nothing goes live without the merchant's yes.
-- **If no store is connected yet:** Explain that calling a store tool opens sign-in, or share the app listing (`https://apps.shopify.com/section-factory`). Building is free; switching bundles or carts live and running A/B tests use the Plus plan. Every change is reversible for 30 days.
+- **If no store is connected yet:** Explain that calling a store tool opens sign-in, or share the app listing (`https://mcp.section.store/go/skill-storefront-audit?topic=bundles&medium=skill`). Building is free; switching bundles or carts live and running A/B tests use the Plus plan. Every change is reversible for 30 days.

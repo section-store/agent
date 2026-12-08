@@ -8,7 +8,7 @@ Your assistant can check a public storefront, quote real bundle and cart drawer 
 - **Official MCP Registry:** `store.section/section-store`
 - **Claude connector:** https://claude.ai/directory/section-store
 - **ChatGPT plugin:** https://chatgpt.com/plugins/plugin_asdk_app_6ad0fb4aa8788191984b1c96486fcaaa
-- **App listing:** https://apps.shopify.com/section-factory
+- **App listing:** https://mcp.section.store/go/agent-repo?topic=bundles&medium=skill&ref=github.com
 - **Docs:** https://section.store/pages/mcp
 
 ## Install

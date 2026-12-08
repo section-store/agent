@@ -7,7 +7,7 @@ description: Rebuild a cart drawer or product-page bundle (quantity breaks, BOGO
 
 Turn a screenshot, URL or description of a cart drawer or product-page bundle into a native Section Store cart or bundle inside the merchant's store. Nothing goes live without the merchant's yes.
 
-Requires the **Section Store MCP server** (`https://mcp.section.store/mcp`). If the store is not connected yet, calling `get_store` opens sign-in (and links to `https://apps.shopify.com/section-factory` if the app is not installed).
+Requires the **Section Store MCP server** (`https://mcp.section.store/mcp`). If the store is not connected yet, calling `get_store` opens sign-in (and links to `https://mcp.section.store/go/skill-offer-cloner?topic=bundles&medium=skill` if the app is not installed).
 
 ## Six hard rules
 
