@@ -1,13 +1,13 @@
 ---
-name: shopify-bundles-builder
-description: Use when a merchant wants to design, price, inspire, create, replicate (from a screenshot or store URL), or A/B test product-page bundles, quantity breaks, BOGO, mix and match, kits, free gift tiers, subscribe-and-save offers, or raise average order value (AOV) on product pages with Section Store MCP.
+name: shopify-bundles-upsells
+description: Create, design, price, replicate (from a screenshot or store URL), or A/B test Shopify bundles, Shopify upsells, quantity breaks, volume discounts, buy more save more, BOGO (buy X get Y), mix and match, kits, checkbox product add-ons, free gift tiers, and subscribe-and-save offers to increase Shopify AOV. Includes 42 saved top-store bundle templates and live benchmarks from 1,275 Shopify bundle offers via Section Store MCP.
 ---
 
 # Bundle builder
 
 Help merchants design, replicate, and launch high-converting product-page bundles in Section Store. Maximize contribution profit and AOV without breaking checkout or publishing anything without the merchant's yes.
 
-Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four discovery tools (`list_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://mcp.section.store/go/skill-shopify-bundles-builder?topic=bundles&medium=skill`).
+Uses the **Section Store MCP server** (`https://mcp.section.store/mcp`). Four discovery tools (`list_bundle_templates`, `get_bundle_benchmarks`, `check_storefront`, `get_cart_benchmarks`) work with zero sign-in. Building or editing on a store triggers Shopify OAuth automatically (app install: `https://mcp.section.store/go/skill-shopify-bundles-upsells?topic=bundles&medium=skill`).
 
 ## 1. Start where the merchant is
 

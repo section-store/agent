@@ -1,7 +1,7 @@
 {
   "name": "section-store",
   "version": "1.1.0",
-  "description": "Design or replicate product-page bundles from 42 top-store templates and 1,275-offer benchmarks, audit storefronts, rebuild cart drawers, install theme sections and run two-step A/B tests.",
+  "description": "Create or replicate Shopify bundles, upsells, quantity breaks, BOGO, mix and match, cart drawers, theme sections and A/B tests from 42 top-store templates and 1,275-offer benchmarks.",
   "mcpServers": {
     "section-store": {
       "httpUrl": "https://mcp.section.store/mcp",

@@ -48,7 +48,7 @@ gemini extensions install https://github.com/section-store/agent
 
 | Skill | What it does |
 |---|---|
-| [`shopify-bundles-builder`](./skills/shopify-bundles-builder/SKILL.md) | Designs, inspires (from 42 saved top-store templates, 1,275-offer benchmarks or live competitor stores), replicates from screenshots and A/B tests product-page bundles with AOV and margin guardrails. |
+| [`shopify-bundles-upsells`](./skills/shopify-bundles-upsells/SKILL.md) | Designs, inspires (from 42 saved top-store templates, 1,275-offer benchmarks or live competitor stores), replicates from screenshots and A/B tests Shopify bundles, quantity breaks, BOGO, mix and match, kits, free gifts and product-page upsells with AOV and margin guardrails. |
 | [`storefront-audit`](./skills/storefront-audit/SKILL.md) | Checks a public store URL and compares its product page and cart drawer with Section Store's bundle study and cart drawer report. |
 | [`offer-cloner`](./skills/offer-cloner/SKILL.md) | Rebuilds a cart drawer or bundle from a screenshot or link in your store's colors, checks the rendered preview and offers an A/B test. |
 

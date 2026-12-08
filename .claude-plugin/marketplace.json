@@ -5,17 +5,17 @@
     "email": "daniel@section.store"
   },
   "metadata": {
-    "description": "Bundle builder, storefront audit, offer cloning, cart drawer, theme sections and A/B testing skills with Section Store's hosted MCP server.",
+    "description": "Shopify bundles, upsells, quantity breaks, storefront audit, cart drawer, theme sections and A/B testing skills with Section Store's hosted MCP server.",
     "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "section-store",
-      "description": "Design or replicate product-page bundles from 42 top-store templates and 1,275-offer benchmarks, audit storefronts, rebuild cart drawers, install theme sections and run two-step A/B tests.",
+      "description": "Create or replicate Shopify bundles, upsells, quantity breaks, BOGO, mix and match, cart drawers, theme sections and A/B tests from 42 top-store templates and 1,275-offer benchmarks.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/shopify-bundles-builder",
+        "./skills/shopify-bundles-upsells",
         "./skills/storefront-audit",
         "./skills/offer-cloner"
       ]
