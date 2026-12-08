@@ -5,16 +5,17 @@
     "email": "daniel@section.store"
   },
   "metadata": {
-    "description": "Storefront audit, offer cloning, bundles, cart drawer and A/B testing skills with Section Store's hosted MCP server.",
-    "version": "1.0.0"
+    "description": "Bundle builder, storefront audit, offer cloning, cart drawer, theme sections and A/B testing skills with Section Store's hosted MCP server.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "section-store",
-      "description": "Check a public storefront against Section Store's bundle study and cart drawer report, rebuild carts and bundles from screenshots and run two-step A/B tests.",
+      "description": "Design or replicate product-page bundles from 42 top-store templates and 1,275-offer benchmarks, audit storefronts, rebuild cart drawers, install theme sections and run two-step A/B tests.",
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/bundle-builder",
         "./skills/storefront-audit",
         "./skills/offer-cloner"
       ]

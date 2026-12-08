@@ -1,7 +1,7 @@
 {
   "name": "section-store",
-  "version": "1.0.0",
-  "description": "Check a public storefront against Section Store's bundle study and cart drawer report, rebuild carts and bundles from screenshots and run two-step A/B tests.",
+  "version": "1.1.0",
+  "description": "Design or replicate product-page bundles from 42 top-store templates and 1,275-offer benchmarks, audit storefronts, rebuild cart drawers, install theme sections and run two-step A/B tests.",
   "author": {
     "name": "Section Store",
     "email": "daniel@section.store",
@@ -11,6 +11,7 @@
   "repository": "https://github.com/section-store/agent",
   "license": "MIT",
   "skills": [
+    "./skills/bundle-builder",
     "./skills/storefront-audit",
     "./skills/offer-cloner"
   ],
